@@ -2,502 +2,551 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Libreta Militar de Redención – Requisitos | Región Militar N° 8 Santa Cruz</title>
-<meta name="description" content="Requisitos, calculadora de multa y formularios para el trámite de la Libreta Militar de Redención en Santa Cruz.">
-<meta name="theme-color" content="#2c3a1e">
-<link rel="icon" href="img/escudo-bolivia.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>U.E. Buena Fe — Licencias por Salud</title>
 <style>
-  :root{
-    --olivo:#4b5a2a; --olivo-osc:#2c3a1e; --noche:#1b2414; --caqui:#c8b98a; --arena:#efe9d8; --arena2:#f7f4ea;
-    --rojo:#c0272d; --amarillo:#f4c61f; --verde-bandera:#007a3d;
-    --texto:#1e2318; --suave:#5d6352; --borde:#ddd5bd; --ok:#3f7d32;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:"Saira",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--arena2);line-height:1.55}
-  .stencil{font-family:"Saira Stencil One","Saira",sans-serif;font-weight:400;letter-spacing:1px}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f4f8; color: #1a1a2e; min-height: 100vh; display: flex; flex-direction: column; }
+.container { max-width: 620px; margin: 0 auto; padding: 1.2rem 1rem; flex: 1; width: 100%; }
 
-  /* ===== HEADER ===== */
-  .hero{position:relative;color:#fff;overflow:hidden;background:var(--olivo-osc)}
-  .hero::before{content:"";position:absolute;inset:0;opacity:.22;background-size:260px 260px;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 260'%3E%3Cpath fill='%23708a3c' d='M20 30c30-25 70-10 80 15s-20 45-50 40S-5 55 20 30zM150 10c35-5 60 20 55 45s-40 30-60 15-30-55 5-60zM200 120c30 0 55 25 45 50s-50 30-65 10-10-60 20-60zM60 140c25-15 60 0 60 30s-30 50-60 40-25-55 0-70zM120 200c20-10 45 5 40 25s-35 30-50 20-10-35 10-45z'/%3E%3Cpath fill='%23151c0e' d='M100 80c20-10 40 5 35 25s-30 25-45 15-10-30 10-40zM10 200c15-15 40-10 45 10s-15 40-35 35-25-30-10-45zM220 40c15 0 30 15 25 30s-25 20-35 10-5-40 10-40zM170 200c10-10 30-5 30 10s-15 25-30 20-10-20 0-30z'/%3E%3Cpath fill='%23a69a62' d='M60 100c10-5 25 0 25 12s-15 18-25 13-10-20 0-25zM180 80c12-5 25 5 22 15s-18 15-26 8-8-18 4-23zM130 140c8-6 22-2 22 10s-12 16-20 12-10-16-2-22z'/%3E%3C/svg%3E")}
-  .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(75,90,42,.55),transparent 70%),linear-gradient(180deg,rgba(27,36,20,.2),rgba(27,36,20,.75))}
-  .hero-in{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:26px 20px 34px;text-align:center}
-  .insignias{display:flex;justify-content:center;align-items:center;gap:18px;margin-bottom:16px}
-  .placa{background:rgba(255,255,255,.95);border-radius:16px;padding:8px 12px;box-shadow:0 6px 20px rgba(0,0,0,.35);display:grid;place-items:center;height:96px}
-  .placa img{max-height:80px;max-width:120px;display:block}
-  .sep-estrella{color:var(--amarillo);font-size:1.3rem;text-shadow:0 2px 6px rgba(0,0,0,.5)}
-  .hero .region{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.2);padding:4px 12px;border-radius:30px;margin-bottom:10px}
-  .hero h1{margin:0;font-size:clamp(1.7rem,5.5vw,2.7rem);line-height:1.1;text-shadow:0 3px 10px rgba(0,0,0,.5)}
-  .hero h1 span{display:block;color:var(--amarillo)}
-  .hero p{margin:10px auto 0;max-width:520px;opacity:.92}
-  .hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
-  .hero-cta a{text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;font-size:.92rem}
-  .cta1{background:var(--amarillo);color:var(--noche)}
-  .cta2{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
-  .bandera{height:7px;background:linear-gradient(90deg,var(--rojo) 0 33.3%,var(--amarillo) 33.3% 66.6%,var(--verde-bandera) 66.6%)}
+/* HEADER */
+.header { text-align: center; padding: 1.2rem 0 1rem; }
+.header h1 { font-size: 1.15rem; font-weight: 700; color: #1e3a5f; }
+.header p { font-size: 0.78rem; color: #666; margin-top: 3px; }
+.badge-emergencia { display: inline-block; background: #fef2f2; border: 1px solid #fca5a5; color: #dc2626; font-size: 0.72rem; font-weight: 600; padding: 3px 10px; border-radius: 20px; margin-top: 6px; }
 
-  /* ===== LAYOUT ===== */
-  main{max-width:860px;margin:0 auto;padding:0 16px 10px}
-  section{margin-top:34px}
-  .sec-tit{display:flex;align-items:center;gap:12px;margin:0 0 14px}
-  .sec-tit .num{width:38px;height:38px;flex:none;background:var(--olivo);color:var(--amarillo);display:grid;place-items:center;border-radius:8px;font-size:1.05rem;clip-path:polygon(50% 0,100% 20%,100% 80%,50% 100%,0 80%,0 20%)}
-  .sec-tit h2{margin:0;font-size:1.35rem;color:var(--olivo-osc);line-height:1.15}
-  .sec-tit small{display:block;font-family:"Saira",sans-serif;font-size:.8rem;color:var(--suave);letter-spacing:0}
-  .card{background:#fff;border:1px solid var(--borde);border-radius:14px;box-shadow:0 2px 0 rgba(44,58,30,.06),0 8px 24px -14px rgba(44,58,30,.35)}
+/* CARD */
+.card { background: #fff; border-radius: 14px; padding: 1.4rem; box-shadow: 0 2px 10px rgba(0,0,0,0.07); margin-bottom: 1rem; }
 
-  /* avisos */
-  .avisos{display:grid;gap:10px;margin-top:-22px;position:relative;z-index:2}
-  .aviso-p{background:var(--amarillo);color:var(--noche);font-weight:800;text-align:center;padding:13px 16px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(0,0,0,.45);letter-spacing:.3px}
-  .aviso-f{display:flex;gap:12px;align-items:center;padding:12px 16px;background:#fff8dc;border:1px dashed #cfa91a;border-radius:12px;font-size:.93rem}
-  .aviso-f .ic{font-size:1.6rem}
+/* BOTONES DE ROL */
+.btn-rol { display: flex; align-items: center; gap: 14px; width: 100%; padding: 1rem 1.2rem; border-radius: 12px; border: 2px solid; font-family: inherit; cursor: pointer; margin-bottom: 0.75rem; transition: transform 0.12s, box-shadow 0.12s; text-align: left; }
+.btn-rol:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.1); }
+.btn-rol .icono { font-size: 1.8rem; flex-shrink: 0; }
+.btn-rol .texto h3 { font-size: 1rem; font-weight: 700; }
+.btn-rol .texto p { font-size: 0.78rem; color: #666; margin-top: 2px; }
+.btn-padre { background: #eff6ff; border-color: #3b82f6; color: #1d4ed8; }
+.btn-profe { background: #f0fdf4; border-color: #16a34a; color: #15803d; }
+.btn-director { background: #faf5ff; border-color: #9333ea; color: #7e22ce; }
 
-  /* ===== PASOS (timeline) ===== */
-  .pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:p}
-  .paso{padding:14px 12px;text-align:center;position:relative}
-  .paso .ic{width:46px;height:46px;margin:4px auto 0;border-radius:12px;background:var(--arena);color:var(--olivo);display:grid;place-items:center}
-  .paso .ic .ico{width:26px;height:26px}
-  .paso b{display:block;font-size:.92rem;margin-top:4px;color:var(--olivo-osc)}
-  .paso span{font-size:.8rem;color:var(--suave)}
-  .paso::before{counter-increment:p;content:counter(p);position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:var(--olivo);color:#fff;font-size:.72rem;font-weight:800;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--arena2)}
-  @media(max-width:620px){.pasos{grid-template-columns:repeat(2,1fr);row-gap:18px}}
+/* FORMULARIO */
+.form-group { margin-bottom: 1rem; }
+label { display: block; font-size: 0.82rem; font-weight: 600; color: #374151; margin-bottom: 5px; }
+.opt { font-weight: 400; color: #9ca3af; font-size: 0.75rem; }
+input, select { width: 100%; padding: 10px 12px; border: 1.5px solid #d1d5db; border-radius: 8px; font-size: 0.93rem; font-family: inherit; background: #fafafa; color: #1a1a2e; transition: border 0.15s; }
+input:focus, select:focus { outline: none; border-color: #3b82f6; background: #fff; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
 
-  /* ===== CHECKLIST ===== */
-  .instruccion{display:flex;gap:12px;align-items:center;padding:14px 16px;margin-bottom:10px;background:linear-gradient(135deg,var(--olivo),var(--olivo-osc));color:#fff;border:none}
-  .instruccion .dedo{font-size:1.7rem;animation:tap 1.8s infinite}
-  @keyframes tap{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-  .instruccion p{margin:0;font-size:.92rem}
-  .instruccion b{color:var(--amarillo)}
-  .progreso{position:sticky;top:8px;z-index:5;padding:12px 16px;display:flex;align-items:center;gap:12px;margin-bottom:12px;backdrop-filter:blur(6px);background:rgba(255,255,255,.94)}
-  .barra{flex:1;height:12px;background:#e6e1cf;border-radius:8px;overflow:hidden}
-  .barra i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--ok) 0 10px,#4f9440 10px 20px);transition:width .4s cubic-bezier(.2,.8,.2,1)}
-  .progreso b{font-size:.88rem;white-space:nowrap;min-width:92px;text-align:right}
-  .reset{border:1px solid var(--borde);background:var(--arena);color:var(--suave);font:inherit;font-size:.78rem;font-weight:700;padding:6px 10px;border-radius:8px;cursor:pointer}
-  .completo{display:none;margin:-4px 0 12px;padding:12px 16px;border-radius:12px;background:#e7f3e3;border:1px solid #b6d8ab;color:#24561b;font-weight:700;text-align:center}
-  .completo.show{display:block;animation:pop .4s ease}
-  @keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+/* MOTIVOS */
+.motivos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.motivo-btn { padding: 7px 16px; border-radius: 20px; border: 1.5px solid #d1d5db; background: #fafafa; font-size: 0.85rem; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.motivo-btn.sel-dengue { background: #fef2f2; border-color: #dc2626; color: #dc2626; font-weight: 600; }
+.motivo-btn.sel-fiebre { background: #fff7ed; border-color: #ea580c; color: #ea580c; font-weight: 600; }
+.motivo-btn.sel-malestar { background: #fefce8; border-color: #ca8a04; color: #ca8a04; font-weight: 600; }
+.motivo-btn.sel-otro { background: #f0f9ff; border-color: #0284c7; color: #0284c7; font-weight: 600; }
 
-  .req{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-  .req > li{display:flex;gap:14px;padding:14px 16px;cursor:pointer;transition:transform .15s,border-color .2s,background .2s;user-select:none}
-  .req > li:active{transform:scale(.99)}
-  .req > li .chk{flex:none;width:34px;height:34px;border-radius:9px;border:2.5px solid var(--olivo);display:grid;place-items:center;color:transparent;font-weight:900;transition:all .2s;margin-top:2px}
-  .req > li .cuerpo{flex:1;min-width:0}
-  .req .titulo{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-  .req .titulo .n{font-size:.8rem;color:var(--olivo);font-weight:800}
-  .req .titulo strong{font-size:1.02rem}
-  .req ul{margin:6px 0 0;padding-left:18px;font-size:.93rem;color:#323828}
-  .req ul li{margin:2px 0}
-  .req ul b{white-space:nowrap}
-  .req a{color:var(--olivo);font-weight:700}
-  .req > li.ok{background:#f1f7ec;border-color:#bcd8ae}
-  .req > li.ok .chk{background:var(--ok);border-color:var(--ok);color:#fff;animation:pop .25s}
-  .req > li.ok .titulo strong{color:#2e5d24}
-  .chip{font-size:.68rem;font-weight:800;padding:2px 8px;border-radius:20px;letter-spacing:.5px}
-  .chip.op{background:#e3ebf7;color:#2d4f8a}
-  .chip.cop{background:var(--arena);color:var(--olivo-osc);border:1px solid var(--borde)}
-  .nota-v{margin-top:8px;padding:8px 12px;border-radius:8px;font-size:.86rem}
-  .nota-v.info{background:#eef5e8;border-left:4px solid var(--ok)}
-  .nota-v.alerta{background:#fdecea;border-left:4px solid var(--rojo);font-weight:700}
-  .cuenta{margin-top:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--noche);color:#fff;border-radius:10px;padding:10px 14px}
-  .cuenta small{display:block;color:var(--caqui);font-size:.72rem;letter-spacing:1px;text-transform:uppercase}
-  .cuenta b{font-size:1.15rem;letter-spacing:1px}
-  .copiar{border:none;background:var(--amarillo);color:var(--noche);font:inherit;font-weight:800;font-size:.8rem;padding:8px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+/* BOTÓN ENVIAR */
+.btn-enviar { width: 100%; padding: 12px; background: #1d4ed8; color: #fff; border: none; border-radius: 10px; font-size: 1rem; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 0.15s; margin-top: 0.5rem; }
+.btn-enviar:hover { background: #1e40af; }
+.btn-enviar:disabled { background: #93c5fd; cursor: not-allowed; }
 
-  /* ===== CALCULADORA ===== */
-  .calc{padding:18px;background:linear-gradient(180deg,#fff,var(--arena2))}
-  .calc label{font-weight:700;font-size:.92rem}
-  .edad-box{display:flex;align-items:center;gap:10px;margin-top:8px}
-  .edad-box button{width:48px;height:52px;border-radius:12px;border:2px solid var(--borde);background:#fff;font-size:1.4rem;font-weight:800;color:var(--olivo);cursor:pointer}
-  .edad-box input{flex:1;min-width:0;height:52px;text-align:center;font:inherit;font-size:1.5rem;font-weight:800;border:2px solid var(--borde);border-radius:12px;outline:none;color:var(--olivo-osc)}
-  .edad-box input:focus{border-color:var(--olivo)}
-  .res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-  .res div{background:#fff;border:1px solid var(--borde);border-radius:12px;padding:12px;text-align:center}
-  .res span{display:block;font-size:.72rem;color:var(--suave);text-transform:uppercase;letter-spacing:1px;font-weight:700}
-  .res b{font-size:1.25rem}
-  .res .total{grid-column:1/-1;background:var(--olivo-osc);border-color:var(--olivo-osc);color:#fff}
-  .res .total span{color:var(--caqui)}
-  .res .total b{font-size:1.7rem;color:var(--amarillo)}
-  .escala{display:flex;gap:3px;margin-top:14px}
-  .escala i{flex:1;height:8px;border-radius:3px;background:#e2dcc7;transition:background .25s}
-  .escala i.on{background:var(--rojo)}
-  .escala-l{display:flex;justify-content:space-between;font-size:.72rem;color:var(--suave);margin-top:4px}
-  .detalle{font-size:.88rem;margin:12px 0 0;color:#3a4030}
+/* ÉXITO */
+.success-box { background: #f0fdf4; border: 1.5px solid #22c55e; border-radius: 12px; padding: 1.2rem; text-align: center; }
+.success-box h3 { color: #15803d; font-size: 1.1rem; margin-bottom: 6px; }
+.success-box p { color: #166534; font-size: 0.85rem; }
+.btn-nuevo { margin-top: 12px; padding: 9px 22px; background: #15803d; color: #fff; border: none; border-radius: 8px; cursor: pointer; font-family: inherit; font-size: 0.9rem; font-weight: 600; }
 
-  /* ===== DESCARGAS ===== */
-  .descargas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .dl{display:flex;align-items:center;gap:12px;padding:14px;text-decoration:none;color:var(--texto)}
-  .dl .doc{width:46px;height:56px;border-radius:6px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:.75rem;flex:none;position:relative}
-  .dl .doc::after{content:"";position:absolute;top:0;right:0;border-width:0 12px 12px 0;border-style:solid;border-color:var(--arena2) var(--arena2) rgba(0,0,0,.25) rgba(0,0,0,.25)}
-  .dl.w .doc{background:#2b579a}.dl.p .doc{background:var(--rojo)}
-  .dl b{display:block}.dl span{font-size:.8rem;color:var(--suave)}
-  @media(max-width:560px){.descargas{grid-template-columns:1fr}}
+/* LOGIN */
+.login-title { font-size: 1rem; font-weight: 700; color: #1e3a5f; margin-bottom: 1rem; text-align: center; }
+.btn-login { width: 100%; padding: 11px; background: #15803d; color: #fff; border: none; border-radius: 10px; font-size: 0.95rem; font-weight: 700; cursor: pointer; font-family: inherit; margin-top: 0.5rem; }
+.error-msg { color: #dc2626; font-size: 0.82rem; margin-top: 6px; display: none; }
 
-  /* ===== LUGARES ===== */
-  .intro{font-size:.92rem;margin:-4px 0 12px;color:#3a4030}
-  .lugares{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  @media(max-width:620px){.lugares{grid-template-columns:1fr}}
-  .lugar{padding:0;overflow:hidden;display:flex;flex-direction:column}
-  .lugar .top{padding:12px 16px;background:var(--olivo);color:#fff;display:flex;align-items:center;gap:10px}
-  .lugar .top .ic{font-size:1.4rem;display:grid}
-  .lugar .top .ico{width:26px;height:26px}
-  .lugar .top small{display:block;font-size:.68rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--caqui);font-weight:700}
-  .lugar .top b{font-size:1rem;line-height:1.2}
-  .lugar .body{padding:12px 16px;flex:1}
-  .dato{display:flex;gap:8px;font-size:.9rem;margin:5px 0}
-  .dato .i{width:18px;text-align:center;flex:none}
-  .pedir{background:var(--arena);border-radius:8px;padding:8px 12px;font-size:.85rem;margin-top:10px}
-  .acc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--borde)}
-  .acc a{text-align:center;text-decoration:none;font-weight:700;font-size:.85rem;padding:12px 4px;color:var(--olivo-osc)}
-  .acc a+a{border-left:1px solid var(--borde)}
-  .acc a.wa{color:#128c4a}
+/* PANEL PROFESOR */
+.filtros { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1rem; align-items: center; }
+.filtros select { flex: 1; min-width: 100px; }
+.btn-buscar { padding: 10px 18px; background: #1d4ed8; color: #fff; border: none; border-radius: 8px; font-family: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer; }
+.stats-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 1rem; }
+.stat-card { background: #f8fafc; border-radius: 10px; padding: 12px; text-align: center; border: 1px solid #e2e8f0; }
+.stat-card .num { font-size: 1.6rem; font-weight: 700; color: #1e3a5f; }
+.stat-card .lbl { font-size: 0.72rem; color: #64748b; margin-top: 2px; }
+.tabla-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+thead th { background: #f1f5f9; padding: 9px 10px; text-align: left; font-size: 0.75rem; color: #64748b; font-weight: 600; border-bottom: 1.5px solid #e2e8f0; }
+tbody td { padding: 10px; border-bottom: 1px solid #f1f5f9; color: #1a1a2e; }
+tbody tr:hover { background: #f8fafc; }
+.tag { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+.tag-dengue { background: #fef2f2; color: #dc2626; }
+.tag-fiebre { background: #fff7ed; color: #ea580c; }
+.tag-malestar { background: #fefce8; color: #ca8a04; }
+.tag-otro { background: #f0f9ff; color: #0284c7; }
+.empty-msg { text-align: center; padding: 2rem; color: #9ca3af; font-size: 0.9rem; }
+.seccion-title { font-size: 0.9rem; font-weight: 700; color: #1e3a5f; margin-bottom: 1rem; display: flex; align-items: center; gap: 8px; }
+.btn-back { background: none; border: none; cursor: pointer; font-size: 1.1rem; color: #64748b; padding: 0; }
+.btn-pdf { padding: 9px 18px; background: #7e22ce; color: #fff; border: none; border-radius: 8px; font-family: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+.cargando { text-align: center; padding: 2rem; color: #64748b; }
 
-  /* ===== FAQ ===== */
-  details{padding:0;margin-bottom:8px}
-  summary{cursor:pointer;list-style:none;padding:14px 46px 14px 16px;font-weight:700;position:relative}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:6px;background:var(--arena);display:grid;place-items:center;color:var(--olivo);font-weight:800;transition:transform .2s}
-  details[open] summary::after{content:"–"}
-  details p{margin:0;padding:0 16px 14px;font-size:.92rem;color:#3a4030}
+/* FOOTER */
+footer { background: #fff; border-top: 1px solid #e2e8f0; padding: 1rem; text-align: center; margin-top: auto; }
+.footer-inner { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.wa-btn { display: inline-flex; align-items: center; gap: 8px; background: #25d366; color: #fff; padding: 8px 18px; border-radius: 24px; text-decoration: none; font-size: 0.85rem; font-weight: 600; transition: background 0.15s; }
+.wa-btn:hover { background: #1ebe5d; }
+.wa-icon { width: 20px; height: 20px; flex-shrink: 0; }
+footer p { font-size: 0.72rem; color: #9ca3af; margin-top: 6px; }
 
-  /* ===== QR ===== */
-  .qr{display:flex;align-items:center;gap:18px;padding:18px}
-  .qr img{width:130px;height:130px;flex:none;border-radius:8px;border:6px solid #fff;box-shadow:0 0 0 1px var(--borde)}
-  .qr h3{margin:0 0 4px;color:var(--olivo-osc)}
-  .qr p{margin:0 0 10px;font-size:.9rem;color:var(--suave)}
-  .qr button{border:none;background:var(--olivo);color:#fff;font:inherit;font-weight:700;padding:10px 14px;border-radius:10px;cursor:pointer}
-  @media(max-width:480px){.qr{flex-direction:column;text-align:center}}
-
-  /* ===== FOOTER ===== */
-  footer{margin-top:40px;background:var(--noche);color:#c9c3ad;text-align:center;padding:26px 18px 22px;font-size:.84rem}
-  footer .esc{display:flex;justify-content:center;gap:10px;margin-bottom:12px;opacity:.85}
-  footer .esc img{height:34px;background:#fff;border-radius:6px;padding:3px}
-  footer .firma{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);font-size:.76rem;color:#8d8873}
-  footer .firma b{color:#d9d2b8}
-
-  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:var(--noche);color:#fff;padding:10px 18px;border-radius:30px;font-size:.88rem;font-weight:600;transition:transform .3s,opacity .3s;z-index:20;opacity:0;pointer-events:none}
-  .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
-
-  .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
-  .reveal.vis{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.instruccion .dedo{animation:none}}
-  @media print{.hero-cta,.instruccion,.progreso,.calc,.descargas,.acc,.qr,.reset,.copiar{display:none!important}.reveal{opacity:1;transform:none}}
-  .mi{width:16px;height:16px;vertical-align:-3px}
-  .dato .i{color:var(--olivo)}
-  .ico.big{width:30px;height:30px}
-  .aviso-f .ic{color:#9a7a0a;display:grid}
-  .instruccion .dedo{display:grid;color:var(--amarillo)}
-  .cartel{display:flex;gap:16px;align-items:center;padding:14px;margin-top:14px}
-  .cartel .mini{flex:none;width:96px;height:150px;border-radius:8px;overflow:hidden;cursor:zoom-in;box-shadow:0 0 0 1px var(--borde),0 6px 14px -6px rgba(0,0,0,.4);position:relative;border:none;padding:0;background:none}
-  .cartel .mini img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-  .cartel .mini span{position:absolute;inset:auto 0 0 0;background:rgba(27,36,20,.8);color:#fff;font-size:.68rem;font-weight:700;padding:3px 0;text-align:center}
-  .cartel h3{margin:0;color:var(--olivo-osc);font-size:1.05rem}
-  .cartel p{margin:4px 0 10px;font-size:.86rem;color:var(--suave)}
-  .cartel .bts{display:flex;gap:8px;flex-wrap:wrap}
-  .cartel .bts a,.cartel .bts button{font:inherit;font-size:.85rem;font-weight:700;padding:9px 12px;border-radius:9px;cursor:pointer;text-decoration:none}
-  .cartel .ver{background:var(--arena);border:1px solid var(--borde);color:var(--olivo-osc)}
-  .cartel .des{background:var(--olivo);border:1px solid var(--olivo);color:#fff}
-  .visor{position:fixed;inset:0;z-index:30;background:#0a0e08;display:none;flex-direction:column}
-  .visor.abierto{display:flex}
-  .visor .barra-v{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;color:#fff;font-size:.9rem}
-  .visor .barra-v button,.visor .barra-v a{white-space:nowrap;font:inherit;font-weight:700;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:9px;padding:8px 12px;text-decoration:none;cursor:pointer}
-  .visor .lienzo{flex:1;overflow:auto;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;text-align:center}
-  .visor .lienzo img{width:100%;max-width:900px;height:auto;cursor:zoom-in}
-  .visor .lienzo.zoom img{width:200%;max-width:none;cursor:zoom-out}
+/* PRINT */
+@media print {
+  body * { visibility: hidden; }
+  #print-area, #print-area * { visibility: visible; }
+  #print-area { position: absolute; left: 0; top: 0; width: 100%; }
+  .no-print { display: none !important; }
+}
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="hero-in">
-    <div class="insignias">
-      <div class="placa"><img src="img/escudo-bolivia.png" alt="Escudo de Bolivia"></div>
-      <span class="sep-estrella">★</span>
-      <div class="placa"><img src="img/ministerio-defensa.png" alt="Ministerio de Defensa"></div>
-    </div>
-    <span class="region">Región Militar N° 8 · Santa Cruz</span>
-    <h1 class="stencil">Libreta Militar <span>de Redención</span></h1>
-    <p>Requisitos, costos y formularios para personas con 23 años cumplidos o más.</p>
-    <div class="hero-cta">
-      <a class="cta1" href="#requisitos">Ver requisitos</a>
-      <a class="cta2" href="#multa">Calcular mi multa</a>
-    </div>
-  </div>
-  <div class="bandera"></div>
-</header>
-
-<main>
-  <div class="avisos">
-    <div class="aviso-p">EL TRÁMITE Y RECOJO DE LA LIBRETA ES PERSONAL</div>
-    <div class="aviso-f"><span class="ic"><svg class="ico big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></span><span>Presente los documentos en un <b>folder amarillo con fastener</b> (sujetador metálico para hojas perforadas), en el mismo orden de la lista de requisitos.</span></div>
+<div class="container">
+  <div class="header">
+    <h1>🏫 Unidad Educativa Buena Fe</h1>
+    <p>Satélite Norte — Santa Cruz de la Sierra</p>
+    <span class="badge-emergencia">⚠ Emergencia Sanitaria — Dengue 2026</span>
   </div>
 
-  <!-- PASOS -->
-  <section class="reveal">
-    <div class="sec-tit"><span class="num stencil">01</span><h2 class="stencil">El trámite en 4 pasos</h2></div>
-    <div class="pasos">
-      <div class="card paso"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 10.5l1.5 1.5 3-3M8.5 16h7"/></svg></div><b>Reúna</b><span>los documentos</span></div>
-      <div class="card paso"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></div><b>Deposite</b><span>libreta y multa</span></div>
-      <div class="card paso"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 13h6"/></svg></div><b>Entregue</b><span>el folder en oficina</span></div>
-      <div class="card paso"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 6 4-6"/><circle cx="12" cy="15" r="5"/><path d="M12 12.5l.8 1.6 1.7.2-1.2 1.2.3 1.7-1.6-.8-1.6.8.3-1.7-1.2-1.2 1.7-.2z"/></svg></div><b>Recoja</b><span>su libreta</span></div>
+  <!-- PANTALLA INICIO -->
+  <div id="pantalla-inicio">
+    <div class="card">
+      <p style="font-size:0.82rem;color:#64748b;margin-bottom:1rem;text-align:center;">¿Quién eres?</p>
+      <button class="btn-rol btn-padre" onclick="mostrar('pantalla-padre')">
+        <span class="icono">👨‍👩‍👧</span>
+        <div class="texto"><h3>Padre / Tutor</h3><p>Solicitar licencia por salud para mi hijo/a</p></div>
+      </button>
+      <button class="btn-rol btn-profe" onclick="mostrar('pantalla-login'); modoLogin='profesor'">
+        <span class="icono">👨‍🏫</span>
+        <div class="texto"><h3>Profesor</h3><p>Ver solicitudes de mi curso</p></div>
+      </button>
+      <button class="btn-rol btn-director" onclick="mostrar('pantalla-login'); modoLogin='director'">
+        <span class="icono">📋</span>
+        <div class="texto"><h3>Director / Secretaría</h3><p>Reporte general y exportar PDF</p></div>
+      </button>
     </div>
-  </section>
+  </div>
 
-  <!-- REQUISITOS -->
-  <section id="requisitos" class="reveal">
-    <div class="sec-tit"><span class="num stencil">02</span><h2 class="stencil">Requisitos<small>8 documentos, en este orden</small></h2></div>
-
-    <div class="card instruccion">
-      <span class="dedo"><svg class="ico big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
-      <p><b>Use esta lista como control.</b> Toque cada requisito cuando ya lo tenga listo. Su avance queda guardado en este dispositivo.</p>
+  <!-- FORMULARIO PADRE -->
+  <div id="pantalla-padre" style="display:none;">
+    <div class="card">
+      <div class="seccion-title">
+        <button class="btn-back" onclick="mostrar('pantalla-inicio')">←</button>
+        Solicitud de Licencia
+      </div>
+      <div id="form-padre">
+        <div class="form-group">
+          <label>Nombre completo del estudiante</label>
+          <input type="text" id="p-nombre" placeholder="Ej: Juan Carlos Pérez">
+        </div>
+        <div class="form-group row3">
+          <div>
+            <label>Nivel</label>
+            <select id="p-nivel" onchange="actualizarCursos()">
+              <option value="">-- Nivel --</option>
+              <option>Primaria</option>
+              <option>Secundaria</option>
+            </select>
+          </div>
+          <div>
+            <label>Curso</label>
+            <select id="p-curso">
+              <option value="">-- Curso --</option>
+            </select>
+          </div>
+          <div>
+            <label>Paralelo</label>
+            <select id="p-paralelo">
+              <option value="">-- Par. --</option>
+              <option>A</option><option>B</option><option>C</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Motivo de la ausencia</label>
+          <div class="motivos">
+            <button type="button" class="motivo-btn" onclick="selMotivo(this,'dengue')">🦟 Dengue</button>
+            <button type="button" class="motivo-btn" onclick="selMotivo(this,'fiebre')">🌡 Fiebre</button>
+            <button type="button" class="motivo-btn" onclick="selMotivo(this,'malestar')">😷 Malestar general</button>
+            <button type="button" class="motivo-btn" onclick="selMotivo(this,'otro')">📝 Otro</button>
+          </div>
+          <input type="hidden" id="p-motivo">
+        </div>
+        <div class="form-group row2">
+          <div>
+            <label>Teléfono del tutor</label>
+            <input type="tel" id="p-telefono" placeholder="Ej: 70012345">
+          </div>
+          <div>
+            <label>Días de ausencia <span class="opt">(opcional)</span></label>
+            <input type="number" id="p-dias" placeholder="Ej: 3" min="1" max="30">
+          </div>
+        </div>
+        <button class="btn-enviar" onclick="enviarSolicitud()">Enviar solicitud</button>
+      </div>
+      <div id="exito-padre" style="display:none;" class="success-box">
+        <h3>✅ Solicitud enviada</h3>
+        <p>El colegio fue notificado. El profesor de <strong id="exito-curso"></strong> ya puede ver la licencia.</p>
+        <button class="btn-nuevo" onclick="nuevaSolicitud()">Nueva solicitud</button>
+      </div>
     </div>
+  </div>
 
-    <div class="card progreso">
-      <div class="barra"><i id="barra"></i></div>
-      <b id="contador">0 de 8</b>
-      <button class="reset" id="reset" type="button">Reiniciar</button>
+  <!-- LOGIN -->
+  <div id="pantalla-login" style="display:none;">
+    <div class="card">
+      <div class="seccion-title">
+        <button class="btn-back" onclick="mostrar('pantalla-inicio')">←</button>
+        Acceso al sistema
+      </div>
+      <div class="form-group">
+        <label>Usuario</label>
+        <input type="text" id="l-usuario" placeholder="director">
+      </div>
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input type="password" id="l-pass" placeholder="••••••••" onkeydown="if(event.key==='Enter')verificarLogin()">
+      </div>
+      <p class="error-msg" id="login-error">Usuario o contraseña incorrectos.</p>
+      <button class="btn-login" onclick="verificarLogin()">Ingresar</button>
     </div>
-    <div class="completo" id="completo">¡Tiene todos los requisitos! Ordénelos en el folder y acuda a la oficina.</div>
+  </div>
 
-    <ol class="req" id="req">
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">01</span><strong>Formulario N° 001</strong><span class="chip cop">4 COPIAS</span></div>
-        <ul><li>Descárguelo en la sección “Formularios”.</li><li>Cambie y coloque sus datos personales.</li></ul></div></li>
+  <!-- PANEL PROFESOR -->
+  <div id="pantalla-profesor" style="display:none;">
+    <div class="card">
+      <div class="seccion-title" style="justify-content:space-between;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button class="btn-back" onclick="mostrar('pantalla-inicio')">←</button>
+          Ver solicitudes por curso
+        </div>
+        <button style="padding:6px 12px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:6px;font-size:0.78rem;cursor:pointer;font-family:inherit;" onclick="cargarDatos()">🔄 Actualizar</button>
+      </div>
+      <div class="filtros">
+        <select id="f-nivel" onchange="actualizarCursosF()">
+          <option value="">Todos los niveles</option>
+          <option>Primaria</option>
+          <option>Secundaria</option>
+        </select>
+        <select id="f-curso">
+          <option value="">Todos los cursos</option>
+        </select>
+        <select id="f-paralelo">
+          <option value="">Todos los paralelos</option>
+          <option>A</option><option>B</option><option>C</option>
+        </select>
+        <button class="btn-buscar" onclick="filtrarDatos()">Buscar</button>
+      </div>
+      <div class="stats-row">
+        <div class="stat-card"><div class="num" id="st-total">0</div><div class="lbl">Total licencias</div></div>
+        <div class="stat-card"><div class="num" id="st-dengue" style="color:#dc2626;">0</div><div class="lbl">Por dengue</div></div>
+        <div class="stat-card"><div class="num" id="st-hoy">0</div><div class="lbl">Hoy</div></div>
+      </div>
+      <div class="tabla-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Curso</th>
+              <th>Paralelo</th>
+              <th>Motivo</th>
+              <th>Teléfono</th>
+              <th>Días</th>
+              <th>Fecha</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-body">
+            <tr><td colspan="7" class="empty-msg">Cargando datos...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
 
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">02</span><strong>Formulario de solicitud de trámite</strong><span class="chip cop">2 COPIAS</span></div>
-        <ul><li>Está en el mismo archivo descargable.</li><li>Llenado por el interesado.</li></ul></div></li>
-
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">03</span><strong>Certificado de nacimiento</strong></div>
-        <ul><li>Original tramitado en el año (actualizado).</li><li>Una fotocopia simple firmada.</li></ul></div></li>
-
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">04</span><strong>Fotocopia de C.I. firmada</strong></div>
-        <ul><li>El C.I. debe estar vigente.</li></ul></div></li>
-
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">05</span><strong>Fotocopia de título</strong><span class="chip op">SI POSEE</span></div>
-        <ul><li>Título profesional, título de bachiller o documentos de trabajo.</li></ul>
-        <div class="nota-v info">Si no tiene ninguno, no afecta el trámite.</div></div></li>
-
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">06</span><strong>Grupo sanguíneo con talla y peso</strong></div>
-        <ul><li>Procesado por biotecnólogo(a) y sellado por la institución de sanidad.</li><li>Peso y talla impresos, NO escritos a mano.</li></ul>
-        <div class="nota-v info">Si el laboratorio no imprime peso y talla, puede pesarse en la <b>balanza electrónica de una farmacia</b> y engrapar el ticket al certificado.</div></div></li>
-
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">07</span><strong>Fotografías 4x4 a colores, fondo rojo</strong></div>
-        <ul><li><b>4 fotos impresas</b> en papel mate <b>y</b> el <b>archivo digital JPG</b>.</li><li>De frente, corte de cabello tipo cadete N° 1.</li><li>Traje y corbata oscuros, camisa blanca.</li><li>Sin lentes, sin barba, bigotes ni patillas.</li></ul>
-        <div class="nota-v alerta">No se aceptan fotos editadas con Photoshop ni con Inteligencia Artificial.</div></div></li>
-
-      <li class="card"><span class="chk">✓</span><div class="cuerpo">
-        <div class="titulo"><span class="n">08</span><strong>Dos depósitos – Banco Unión</strong></div>
-        <ul><li>A nombre del interesado.</li><li>Depósito 1: costo de la libreta, <b>Bs. 4.000</b>.</li><li>Depósito 2: multa (<a href="#multa">calcúlela aquí</a>).</li></ul>
-        <div class="cuenta"><div><small>Cuenta Varios · Ministerio de Defensa</small><b>1-24276087</b></div><button class="copiar" type="button" data-copiar="1-24276087">Copiar</button></div></div></li>
-    </ol>
-    <div class="card cartel">
-      <button type="button" class="mini" id="abrirCartel" aria-label="Ver cartel ampliado"><img src="img/cartel-requisitos-libreta-redencion.jpg" alt="Cartel de requisitos" loading="lazy"><span>Ampliar</span></button>
-      <div>
-        <h3 class="stencil">Cartel oficial de requisitos</h3>
-        <p>El mismo cartel publicado en la Región Militar N° 8.</p>
-        <div class="bts">
-          <button type="button" class="ver" id="abrirCartel2">Ver ampliado</button>
-          <a class="des" href="img/cartel-requisitos-libreta-redencion.jpg" download="Cartel-Requisitos-Libreta-Redencion.jpg">Descargar (JPG)</a>
+  <!-- PANEL DIRECTOR -->
+  <div id="pantalla-director" style="display:none;">
+    <div id="print-area">
+      <div class="card">
+        <div class="seccion-title no-print" style="justify-content:space-between;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button class="btn-back" onclick="mostrar('pantalla-inicio')">←</button>
+            Reporte General de Licencias
+          </div>
+          <button class="btn-pdf no-print" onclick="imprimirPDF()">🖨 Exportar PDF</button>
+        </div>
+        <div id="print-header" style="display:none;text-align:center;margin-bottom:1rem;">
+          <h2 style="font-size:1rem;color:#1e3a5f;">Unidad Educativa Buena Fe — Satélite Norte</h2>
+          <p style="font-size:0.8rem;color:#666;">Reporte de Licencias por Salud — Emergencia Sanitaria Dengue 2026</p>
+          <p style="font-size:0.78rem;color:#999;margin-top:4px;">Generado el <span id="fecha-reporte"></span></p>
+        </div>
+        <div class="stats-row">
+          <div class="stat-card"><div class="num" id="dst-total">0</div><div class="lbl">Total</div></div>
+          <div class="stat-card"><div class="num" id="dst-dengue" style="color:#dc2626;">0</div><div class="lbl">Dengue</div></div>
+          <div class="stat-card"><div class="num" id="dst-hoy">0</div><div class="lbl">Hoy</div></div>
+        </div>
+        <div class="tabla-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nombre completo</th>
+                <th>Curso</th>
+                <th>Paralelo</th>
+                <th>Motivo</th>
+                <th>Fecha</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-director">
+              <tr><td colspan="5" class="empty-msg">Cargando...</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
-  </section>
+  </div>
 
-  <!-- MULTA -->
-  <section id="multa" class="reveal">
-    <div class="sec-tit"><span class="num stencil">03</span><h2 class="stencil">Calcule su multa<small>Bs. 200 por cada año después de los 23</small></h2></div>
-    <div class="card calc">
-      <label for="edad">Ingrese su edad actual</label>
-      <div class="edad-box">
-        <button type="button" id="menos" aria-label="Restar un año">−</button>
-        <input id="edad" type="number" inputmode="numeric" min="18" max="99" placeholder="—">
-        <button type="button" id="mas" aria-label="Sumar un año">+</button>
-      </div>
-      <div class="res">
-        <div><span>Libreta</span><b>Bs. 4.000</b></div>
-        <div><span>Multa</span><b id="multaV">—</b></div>
-        <div class="total"><span>Total a depositar</span><b id="totalV">—</b></div>
-      </div>
-      <div class="escala" id="escala"></div>
-      <div class="escala-l"><span>23 años</span><span>Tope Bs. 2.000 (33+)</span></div>
-      <p class="detalle" id="detalle">Hasta los 23 años cumplidos no se paga multa. Desde los 24 se suman Bs. 200 por año, con un máximo de Bs. 2.000.</p>
-    </div>
-  </section>
+</div><!-- end container -->
 
-  <!-- FORMULARIOS -->
-  <section id="formularios" class="reveal">
-    <div class="sec-tit"><span class="num stencil">04</span><h2 class="stencil">Formularios<small>Formulario 001 y solicitud de trámite</small></h2></div>
-    <div class="descargas">
-      <a class="card dl w" href="documentos/Formulario-001-y-Solicitud-Libreta-Redencion.docx" download><span class="doc">DOCX</span><span><b>Descargar en Word</b><span>Editable · para llenar sus datos</span></span></a>
-      <a class="card dl p" href="documentos/Formulario-001-y-Solicitud-Libreta-Redencion.pdf" target="_blank" rel="noopener"><span class="doc">PDF</span><span><b>Ver en PDF</b><span>Para revisar o imprimir</span></span></a>
-    </div>
-  </section>
-
-  <!-- OFICINA -->
-  <section class="reveal">
-    <div class="sec-tit"><span class="num stencil">05</span><h2 class="stencil">Dónde presentar el trámite<small>Oficina de la Región Militar N° 8</small></h2></div>
-    <div class="card lugar">
-      <div class="top"><span class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Ministerio de Defensa</small><b>Región Militar N° 8 – Santa Cruz</b></div></div>
-      <div class="body">
-        <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span>Calle Roboré N° 19, Santa Cruz de la Sierra</span></div>
-        <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span>3580022</span></div>
-        <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Lun–Vie 08:00–12:00 y 15:00–18:00</span></div>
-      </div>
-      <div class="acc" style="grid-template-columns:1fr 1fr">
-        <a href="tel:+5913580022"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> Llamar</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Regi%C3%B3n+Militar+8+Santa+Cruz&query_place_id=ChIJw191i13p8ZMRi9ujGUix-pE" target="_blank" rel="noopener"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Cómo llegar</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- LUGARES -->
-  <section class="reveal">
-    <div class="sec-tit"><span class="num stencil">06</span><h2 class="stencil">Lugares de referencia<small>Conocen el formato requerido</small></h2></div>
-    <p class="intro">Estos lugares ya trabajan con los requisitos de la libreta. Puede acudir a otro de su preferencia, siempre que cumpla exactamente con lo indicado.</p>
-    <div class="lugares">
-      <div class="card lugar">
-        <div class="top"><span class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/></svg></span><div><small>Grupo sanguíneo</small><b>Laboratorio de Análisis Clínico San Patricio</b></div></div>
-        <div class="body">
-          <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span>Av. Landívar N° 350, Edif. Centro de Diagnóstico, 2do piso</span></div>
-          <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span>65028204 · 70066202</span></div>
-          <div class="pedir"><b>Pida:</b> grupo sanguíneo con sello. Si no incluyen peso y talla, use el ticket de una balanza de farmacia.</div>
-        </div>
-        <div class="acc">
-          <a href="tel:+59165028204"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> Llamar</a>
-          <a class="wa" href="https://wa.me/59170066202" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="https://maps.app.goo.gl/VcMgsNbXS44VgRbZA" target="_blank" rel="noopener"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Mapa</a>
-        </div>
-      </div>
-      <div class="card lugar">
-        <div class="top"><span class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><div><small>Fotografías</small><b>Creartevision – Estudio fotográfico</b></div></div>
-        <div class="body">
-          <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span>Calle México N° 24, casi Av. Cañoto</span></div>
-          <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Lun–Vie 09:00–18:30 · Sáb 10:00–16:00</span></div>
-          <div class="dato"><span class="i"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span>79833932</span></div>
-          <div class="pedir"><b>Pida:</b> 4 fotos 4x4 fondo rojo en papel mate + archivo JPG, sin retoques.</div>
-        </div>
-        <div class="acc">
-          <a href="tel:+59179833932"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> Llamar</a>
-          <a class="wa" href="https://wa.me/59179833932" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="https://www.google.com/maps/place/Crearte+Visi%C3%B3n/@-17.7782201,-63.1907935,17z/data=!3m1!4b1!4m6!3m5!1s0x93f1e9579af3e61f:0x36c5f27f8dc10c2a!8m2!3d-17.7782252!4d-63.1885995!16s%2Fg%2F11tcv6w3pr?hl=es" target="_blank" rel="noopener"><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Mapa</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="reveal">
-    <div class="sec-tit"><span class="num stencil">07</span><h2 class="stencil">Preguntas frecuentes</h2></div>
-    <details class="card"><summary>¿Otra persona puede hacer el trámite por mí?</summary><p>No. El trámite y el recojo de la libreta son personales.</p></details>
-    <details class="card"><summary>No tengo título profesional ni de bachiller, ¿puedo tramitarla?</summary><p>Sí. La fotocopia de título se presenta solo si la tiene; no tenerla no afecta el trámite.</p></details>
-    <details class="card"><summary>¿Cuánto pago si tengo más de 33 años?</summary><p>La multa tiene un tope de Bs. 2.000. Total: Bs. 4.000 de la libreta + Bs. 2.000 de multa, en dos depósitos separados.</p></details>
-    <details class="card"><summary>Mi laboratorio no pone el peso y la talla, ¿qué hago?</summary><p>Pésese en la balanza electrónica de una farmacia que imprima ticket y engrápelo al certificado de grupo sanguíneo. No se aceptan datos escritos a mano.</p></details>
-    <details class="card"><summary>¿Las fotos pueden ser solo digitales?</summary><p>No. Debe llevar 4 fotografías impresas en papel mate y además el archivo digital en formato JPG.</p></details>
-  </section>
-
-  <!-- QR -->
-  <section class="reveal">
-    <div class="card qr">
-      <img src="qr.png" alt="Código QR de esta página">
-      <div>
-        <h3 class="stencil">Comparta esta información</h3>
-        <p>Escanee el código QR o envíe el enlace a quien lo necesite.</p>
-        <button type="button" id="compartir">Compartir enlace</button>
-      </div>
-    </div>
-  </section>
-</main>
-
+<!-- FOOTER -->
 <footer>
-  <div class="esc"><img src="img/escudo-bolivia.png" alt=""><img src="img/ministerio-defensa.png" alt=""></div>
-  Información referencial según los requisitos publicados por la Región Militar N° 8 – Santa Cruz.<br>Ante cualquier cambio, prevalece lo indicado en la oficina.
+  <div class="footer-inner">
+    <a class="wa-btn" href="https://wa.me/59173138524" target="_blank">
+      <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+      73138524
+    </a>
+  </div>
+  <p>U.E. Buena Fe — Sistema de Licencias por Salud</p>
 </footer>
 
-<div class="visor" id="visor" role="dialog" aria-label="Cartel de requisitos">
-  <div class="barra-v"><span>Toque la imagen para acercar</span><span style="display:flex;gap:8px"><a href="img/cartel-requisitos-libreta-redencion.jpg" download="Cartel-Requisitos-Libreta-Redencion.jpg">Descargar</a><button type="button" id="cerrarVisor">Cerrar ✕</button></span></div>
-  <div class="lienzo" id="lienzo"><img src="img/cartel-requisitos-libreta-redencion.jpg" alt="Cartel de requisitos ampliado"></div>
-</div>
-
-<div class="toast" id="toast"></div>
-
 <script>
-(function(){
-  var $=function(s){return document.querySelector(s)};
-  var toast=function(t){var e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('show')},2200)};
+// =============================================
+// CONFIGURACIÓN — reemplazar con tu URL de Apps Script
+// =============================================
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwL-JrmckM7VHfBvJSCeDuylOQ_Zrc-5uYBksYRKZG06aum48h8OA06S14oBg2upYQ/exec';
+const CREDENCIAL_USUARIO = 'director';
+const CREDENCIAL_PASS = 'satelite2026';
 
-  /* checklist */
-  var items=document.querySelectorAll('#req > li'), KEY='libreta-checklist-v2', est=[];
-  try{est=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
-  function guardar(){try{localStorage.setItem(KEY,JSON.stringify(est))}catch(e){}}
-  function pintar(){
-    var n=0; items.forEach(function(li,i){li.classList.toggle('ok',!!est[i]); if(est[i])n++;});
-    $('#barra').style.width=(n/items.length*100)+'%';
-    $('#contador').textContent=n+' de '+items.length;
-    $('#completo').classList.toggle('show',n===items.length);
+// =============================================
+let modoLogin = 'profesor';
+let todosLosDatos = [];
+
+// CURSOS
+const cursosMap = {
+  'Primaria': ['1ro','2do','3ro','4to','5to','6to'],
+  'Secundaria': ['1ro','2do','3ro','4to','5to','6to']
+};
+
+function actualizarCursos() {
+  const nivel = document.getElementById('p-nivel').value;
+  const sel = document.getElementById('p-curso');
+  sel.innerHTML = '<option value="">-- Curso --</option>';
+  if (cursosMap[nivel]) {
+    cursosMap[nivel].forEach(c => {
+      const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o);
+    });
   }
-  items.forEach(function(li,i){li.addEventListener('click',function(ev){
-    if(ev.target.closest('a,button'))return;
-    est[i]=!est[i]; guardar(); pintar();
-  });});
-  $('#reset').addEventListener('click',function(){est=[];guardar();pintar();toast('Lista reiniciada');});
-  pintar();
+}
 
-  /* copiar cuenta */
-  document.querySelectorAll('[data-copiar]').forEach(function(b){b.addEventListener('click',function(){
-    var t=b.getAttribute('data-copiar');
-    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('Cuenta copiada: '+t)},function(){toast('Cuenta: '+t)});
-  });});
+function actualizarCursosF() {
+  const nivel = document.getElementById('f-nivel').value;
+  const sel = document.getElementById('f-curso');
+  sel.innerHTML = '<option value="">Todos los cursos</option>';
+  const lista = nivel ? cursosMap[nivel] : [...cursosMap['Primaria'], ...cursosMap['Secundaria']];
+  lista.forEach(c => {
+    const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o);
+  });
+}
 
-  /* calculadora */
-  var esc=$('#escala'); for(var k=0;k<10;k++){esc.appendChild(document.createElement('i'))}
-  var fmt=function(v){return 'Bs. '+v.toLocaleString('es-BO')};
-  var inp=$('#edad');
-  function calc(){
-    var e=parseInt(inp.value,10), bars=esc.children;
-    if(!e||e<18||e>99){$('#multaV').textContent='—';$('#totalV').textContent='—';for(var j=0;j<10;j++)bars[j].classList.remove('on');return;}
-    var anios=Math.max(0,e-23), multa=Math.min(anios*200,2000);
-    $('#multaV').textContent=fmt(multa); $('#totalV').textContent=fmt(4000+multa);
-    for(var j=0;j<10;j++)bars[j].classList.toggle('on',j<Math.min(anios,10));
-    $('#detalle').innerHTML = anios===0 ? '<b>No paga multa.</b> Realice solo el depósito de Bs. 4.000.'
-      : multa===2000 ? 'Más de 10 años de retraso: <b>multa fija de Bs. 2.000</b>. Realice 2 depósitos: Bs. 4.000 y Bs. 2.000.'
-      : '<b>'+anios+' año(s)</b> × Bs. 200. Realice 2 depósitos: Bs. 4.000 y '+fmt(multa)+'.';
+// PANTALLAS
+function mostrar(id) {
+  ['pantalla-inicio','pantalla-padre','pantalla-login','pantalla-profesor','pantalla-director']
+    .forEach(p => document.getElementById(p).style.display = 'none');
+  document.getElementById(id).style.display = 'block';
+}
+
+// MOTIVO
+let motivoSel = '';
+function selMotivo(btn, motivo) {
+  document.querySelectorAll('.motivo-btn').forEach(b => b.className = 'motivo-btn');
+  btn.classList.add('sel-' + motivo);
+  motivoSel = motivo === 'dengue' ? 'Dengue' : motivo === 'fiebre' ? 'Fiebre' : motivo === 'malestar' ? 'Malestar general' : 'Otro';
+  document.getElementById('p-motivo').value = motivoSel;
+}
+
+// LOGIN
+function verificarLogin() {
+  const u = document.getElementById('l-usuario').value.trim();
+  const p = document.getElementById('l-pass').value;
+  const err = document.getElementById('login-error');
+  if (u === CREDENCIAL_USUARIO && p === CREDENCIAL_PASS) {
+    err.style.display = 'none';
+    if (modoLogin === 'profesor') {
+      mostrar('pantalla-profesor');
+      cargarDatos();
+    } else {
+      mostrar('pantalla-director');
+      cargarDatosDirector();
+    }
+  } else {
+    err.style.display = 'block';
   }
-  inp.addEventListener('input',calc);
-  $('#mas').addEventListener('click',function(){inp.value=Math.min(99,(parseInt(inp.value,10)||23)+1);calc();});
-  $('#menos').addEventListener('click',function(){inp.value=Math.max(18,(parseInt(inp.value,10)||24)-1);calc();});
+}
 
-  /* compartir */
-  $('#compartir').addEventListener('click',function(){
-    var d={title:document.title,text:'Requisitos Libreta Militar de Redención',url:location.href};
-    if(navigator.share){navigator.share(d).catch(function(){})}
-    else{(navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(function(){toast('Enlace copiado')},function(){toast(location.href)})}
+// ENVIAR SOLICITUD
+async function enviarSolicitud() {
+  const nombre = document.getElementById('p-nombre').value.trim();
+  const nivel = document.getElementById('p-nivel').value;
+  const curso = document.getElementById('p-curso').value;
+  const paralelo = document.getElementById('p-paralelo').value;
+  const motivo = document.getElementById('p-motivo').value;
+  const telefono = document.getElementById('p-telefono').value.trim();
+  const dias = document.getElementById('p-dias').value;
+
+  if (!nombre || !nivel || !curso || !paralelo || !motivo || !telefono) {
+    alert('Por favor completá todos los campos obligatorios.');
+    return;
+  }
+
+  const btn = document.querySelector('.btn-enviar');
+  btn.disabled = true;
+  btn.textContent = 'Enviando...';
+
+  const datos = { nombre, nivel, curso, paralelo, motivo, telefono, dias: dias || '-' };
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(datos)
+    });
+    document.getElementById('exito-curso').textContent = nivel + ' ' + curso + ' ' + paralelo;
+    document.getElementById('form-padre').style.display = 'none';
+    document.getElementById('exito-padre').style.display = 'block';
+  } catch(e) {
+    alert('Error al enviar. Verificá tu conexión.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Enviar solicitud';
+  }
+}
+
+function nuevaSolicitud() {
+  document.getElementById('p-nombre').value = '';
+  document.getElementById('p-nivel').value = '';
+  document.getElementById('p-curso').innerHTML = '<option value="">-- Curso --</option>';
+  document.getElementById('p-paralelo').value = '';
+  document.getElementById('p-telefono').value = '';
+  document.getElementById('p-dias').value = '';
+  document.querySelectorAll('.motivo-btn').forEach(b => b.className = 'motivo-btn');
+  motivoSel = '';
+  document.getElementById('form-padre').style.display = 'block';
+  document.getElementById('exito-padre').style.display = 'none';
+}
+
+// CARGAR DATOS PROFESOR
+async function cargarDatos() {
+  document.getElementById('tabla-body').innerHTML = '<tr><td colspan="7" class="cargando">Cargando datos...</td></tr>';
+  try {
+    const res = await fetch(SCRIPT_URL + '?action=get');
+    const json = await res.json();
+    todosLosDatos = json.data || [];
+    filtrarDatos();
+  } catch(e) {
+    document.getElementById('tabla-body').innerHTML = '<tr><td colspan="7" class="empty-msg">Error al cargar. Verificá tu conexión.</td></tr>';
+  }
+}
+
+function filtrarDatos() {
+  const nivel = document.getElementById('f-nivel').value;
+  const curso = document.getElementById('f-curso').value;
+  const paralelo = document.getElementById('f-paralelo').value;
+  const hoy = new Date().toLocaleDateString('es-BO');
+
+  let filtrados = todosLosDatos.filter(d => {
+    return (!nivel || d.nivel === nivel) &&
+           (!curso || d.curso === curso) &&
+           (!paralelo || d.paralelo === paralelo);
   });
 
-  /* visor cartel */
-  var visor=$('#visor'), lienzo=$('#lienzo');
-  function abrir(){visor.classList.add('abierto');document.body.style.overflow='hidden';}
-  function cerrar(){visor.classList.remove('abierto');lienzo.classList.remove('zoom');document.body.style.overflow='';}
-  $('#abrirCartel').addEventListener('click',abrir); $('#abrirCartel2').addEventListener('click',abrir);
-  $('#cerrarVisor').addEventListener('click',cerrar);
-  lienzo.querySelector('img').addEventListener('click',function(){lienzo.classList.toggle('zoom')});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar()});
+  const total = filtrados.length;
+  const dengue = filtrados.filter(d => d.motivo === 'Dengue').length;
+  const hoyCount = filtrados.filter(d => d.fecha && d.fecha.startsWith(hoy.split('/').reverse().join('-'))).length;
 
-  /* animación al aparecer */
-  var rv=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('vis');io.unobserve(x.target)}})},{threshold:.08});
-    rv.forEach(function(r){io.observe(r)});
-  } else rv.forEach(function(r){r.classList.add('vis')});
-})();
+  document.getElementById('st-total').textContent = total;
+  document.getElementById('st-dengue').textContent = dengue;
+  document.getElementById('st-hoy').textContent = hoyCount;
+
+  const tbody = document.getElementById('tabla-body');
+  if (filtrados.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="7" class="empty-msg">No hay solicitudes con esos filtros.</td></tr>';
+    return;
+  }
+
+  tbody.innerHTML = filtrados.map(d => `
+    <tr>
+      <td><strong>${d.nombre}</strong></td>
+      <td>${d.nivel} ${d.curso}</td>
+      <td>${d.paralelo}</td>
+      <td><span class="tag tag-${d.motivo ? d.motivo.toLowerCase().replace(' general','') : 'otro'}">${d.motivo}</span></td>
+      <td>${d.telefono}</td>
+      <td>${d.dias || '-'}</td>
+      <td style="font-size:0.78rem;color:#64748b;">${formatFecha(d.fecha)}</td>
+    </tr>
+  `).join('');
+}
+
+// CARGAR DATOS DIRECTOR
+async function cargarDatosDirector() {
+  document.getElementById('tabla-director').innerHTML = '<tr><td colspan="5" class="cargando">Cargando...</td></tr>';
+  try {
+    const res = await fetch(SCRIPT_URL + '?action=get');
+    const json = await res.json();
+    const datos = json.data || [];
+    const hoy = new Date().toISOString().split('T')[0];
+
+    document.getElementById('dst-total').textContent = datos.length;
+    document.getElementById('dst-dengue').textContent = datos.filter(d => d.motivo === 'Dengue').length;
+    document.getElementById('dst-hoy').textContent = datos.filter(d => d.fecha && d.fecha.startsWith(hoy)).length;
+    document.getElementById('fecha-reporte').textContent = new Date().toLocaleDateString('es-BO', {day:'2-digit',month:'long',year:'numeric'});
+
+    if (datos.length === 0) {
+      document.getElementById('tabla-director').innerHTML = '<tr><td colspan="5" class="empty-msg">No hay solicitudes registradas.</td></tr>';
+      return;
+    }
+
+    document.getElementById('tabla-director').innerHTML = datos.map(d => `
+      <tr>
+        <td><strong>${d.nombre}</strong></td>
+        <td>${d.nivel} ${d.curso}</td>
+        <td>${d.paralelo}</td>
+        <td><span class="tag tag-${d.motivo ? d.motivo.toLowerCase().replace(' general','') : 'otro'}">${d.motivo}</span></td>
+        <td style="font-size:0.78rem;color:#64748b;">${formatFecha(d.fecha)}</td>
+      </tr>
+    `).join('');
+  } catch(e) {
+    document.getElementById('tabla-director').innerHTML = '<tr><td colspan="5" class="empty-msg">Error al cargar datos.</td></tr>';
+  }
+}
+
+function imprimirPDF() {
+  document.getElementById('print-header').style.display = 'block';
+  window.print();
+  setTimeout(() => document.getElementById('print-header').style.display = 'none', 1000);
+}
+
+function formatFecha(f) {
+  if (!f) return '-';
+  try {
+    const d = new Date(f);
+    return d.toLocaleDateString('es-BO', {day:'2-digit',month:'2-digit',year:'numeric'}) + ' ' +
+           d.toLocaleTimeString('es-BO', {hour:'2-digit',minute:'2-digit'});
+  } catch(e) { return f; }
+}
 </script>
 </body>
 </html>
